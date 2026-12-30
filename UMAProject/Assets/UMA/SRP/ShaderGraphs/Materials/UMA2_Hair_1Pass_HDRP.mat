@@ -99,6 +99,7 @@ Material:
     - _EnableBlendModePreserveSpecularLighting: 0
     - _EnableFogOnTransparent: 1
     - _ExcludeFromTUAndAA: 0
+    - _HairControlSource: 0
     - _HairSmoothness: 0.7
     - _OcclusionInensity: 1
     - _OpaqueCullMode: 2

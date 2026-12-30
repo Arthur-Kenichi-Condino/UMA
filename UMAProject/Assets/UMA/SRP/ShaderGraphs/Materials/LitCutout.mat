@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
-  version: 10
+  version: 11
 --- !u!21 &2100000
 Material:
   serializedVersion: 8
@@ -133,9 +133,12 @@ Material:
     - _Parallax: 0.005
     - _QueueControl: 0
     - _QueueOffset: 0
+    - _ReceiveFog: 1
     - _ReceiveShadows: 1
     - _Root_Shift: 0.5
     - _Root_Tip_Intensity: 0
+    - _ScreenSpaceReflections: 1
+    - _ScreenSpaceReflectionsContributeTransparent: 1
     - _ShadowClip: 0.5
     - _Smoothness: 0
     - _SmoothnessTextureChannel: 0
@@ -155,7 +158,7 @@ Material:
     - _ZWriteControl: 0
     m_Colors:
     - _BaseColor: {r: 0.26415092, g: 0.17399162, b: 0.113800846, a: 1}
-    - _Color: {r: 0.2641509, g: 0.17399159, b: 0.113800816, a: 1}
+    - _Color: {r: 0.26415092, g: 0.17399162, b: 0.113800846, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _Normal: {r: 0, g: 0, b: 0, a: 0}
     - _RootColor: {r: 0.20754719, g: 0.14253789, b: 0.09463628, a: 1}
