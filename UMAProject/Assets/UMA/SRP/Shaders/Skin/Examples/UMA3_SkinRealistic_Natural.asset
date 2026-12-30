@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: UMA3_SkinRealistic_Natural
   m_EditorClassIdentifier: UMA_Core::UMA.UMAMaterial
   supportsSourceUVCropping: 0
+  parametersReplaceColorMultiplier: 0
   _material: {fileID: 2100000, guid: ed4225f534ca1794594f3fb6db2cee83, type: 2}
-  _HDRPMaterial: {fileID: 2100000, guid: 96c2261d5021a32458020318a72e7ee7, type: 2}
+  _HDRPMaterial: {fileID: 0}
   _secondPass: {fileID: 0}
   _HDRPSecondPass: {fileID: 0}
   _hasSpeedMaterialBackup: 0
@@ -22,6 +23,8 @@ MonoBehaviour:
   _speedBackupSecondPass: {fileID: 0}
   _speedBackupHDRPMaterial: {fileID: 0}
   _speedBackupHDRPSecondPass: {fileID: 0}
+  _hasSpeedSkinBackup: 0
+  _speedBackupSkinMaterial: {fileID: 0}
   materialType: 2
   channels:
   - channelType: 4
@@ -33,6 +36,7 @@ MonoBehaviour:
     ConvertRenderTexture: 0
     UseExistingTextureForChannel: 0
     NonShaderTexture: 0
+    NeverCompress: 0
     textureChannelLayout:
       mode: 0
       red: 0
@@ -61,6 +65,7 @@ MonoBehaviour:
     ConvertRenderTexture: 0
     UseExistingTextureForChannel: 0
     NonShaderTexture: 0
+    NeverCompress: 0
     textureChannelLayout:
       mode: 0
       red: 0
@@ -89,6 +94,7 @@ MonoBehaviour:
     ConvertRenderTexture: 0
     UseExistingTextureForChannel: 0
     NonShaderTexture: 0
+    NeverCompress: 0
     textureChannelLayout:
       mode: 1
       red: 2048
@@ -117,6 +123,7 @@ MonoBehaviour:
     ConvertRenderTexture: 0
     UseExistingTextureForChannel: 0
     NonShaderTexture: 0
+    NeverCompress: 0
     textureChannelLayout:
       mode: 1
       red: 131072
@@ -138,7 +145,7 @@ MonoBehaviour:
       platformOverrides: []
   generateMipMaps: 1
   MipMapBias: 0
-  AnisoLevel: 1
+  AnisoLevel: 8
   MatFilterMode: 1
   Compression: 0
   shaderParms: []
